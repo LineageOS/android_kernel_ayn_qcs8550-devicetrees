@@ -11,3 +11,13 @@
 	qcom,board-id = <0x1001f 0>;
 	moorechip,device-id = <4>;
 };
+
+&qupv3_hub_i2c2 {
+	aw883xx_smartpa@34 {
+		sound-channel = <1>;
+	};
+
+	aw883xx_smartpa@35 {
+		sound-channel = <0>;
+	};
+};
