@@ -674,13 +674,13 @@
 	usb-therm {
 		trips {
 			fan_thmbat0_config0: fan-thmbat0-config0 {
-				temperature = <43000>;
-				hysteresis = <2000>;
+				temperature = <47000>;
+				hysteresis = <3000>;
 				type = "passive";
 			};
 
 			fan_thmbat1_config1: fan-thmbat1-config1 {
-				temperature = <45000>;
+				temperature = <52000>;
 				hysteresis = <3000>;
 				type = "passive";
 			};
@@ -689,12 +689,12 @@
 		cooling-maps {
 			fan_cdev_0 {
 				trip = <&fan_thmbat0_config0>;
-				cooling-device = <&fan0 6 7>;
+				cooling-device = <&fan0 1 2>;
 			};
 
 			fan_cdev_1 {
 				trip = <&fan_thmbat1_config1>;
-				cooling-device = <&fan0 7 8>;
+				cooling-device = <&fan0 3 4>;
 			};
 		};
 	};
