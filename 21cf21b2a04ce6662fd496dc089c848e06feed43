@@ -16,6 +16,23 @@
       "message": "geniex doesn\u0027t run on Thor tho.",
       "revId": "21cf21b2a04ce6662fd496dc089c848e06feed43",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e5b9500_a9e24b5c",
+        "filename": "qcom/kalama.dtsi",
+        "patchSetId": 2
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-12-17T21:41:33Z",
+      "side": 1,
+      "message": "cdsp-pas-csdp -\u003e cdsp-pas",
+      "revId": "21cf21b2a04ce6662fd496dc089c848e06feed43",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
