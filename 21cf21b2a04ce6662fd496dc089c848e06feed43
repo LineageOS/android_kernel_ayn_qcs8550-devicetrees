@@ -18,6 +18,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b161e06_6f81a550",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 34240
+      },
+      "writtenOn": "2026-12-18T17:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "429e0bba_58a7536d",
+      "revId": "21cf21b2a04ce6662fd496dc089c848e06feed43",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3e5b9500_a9e24b5c",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-12-17T21:41:33Z",
       "side": 1,
       "message": "cdsp-pas-csdp -\u003e cdsp-pas",
+      "revId": "21cf21b2a04ce6662fd496dc089c848e06feed43",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbb202ee_be690c32",
+        "filename": "qcom/kalama.dtsi",
+        "patchSetId": 2
+      },
+      "lineNbr": 2733,
+      "author": {
+        "id": 34240
+      },
+      "writtenOn": "2026-12-18T17:01:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3e5b9500_a9e24b5c",
       "revId": "21cf21b2a04ce6662fd496dc089c848e06feed43",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
